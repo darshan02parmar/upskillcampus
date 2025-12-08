@@ -93,15 +93,15 @@ Project1/
 │   └── Final_Submission_Traffic.csv           # Project 1 predictions
 │
 ├── Visualizations/
-│   ├── Week1_Average_Vehicles_by_Hour.png     # Traffic patterns
-│   ├── Week1_Traffic_by_Junction.png          # Junction analysis
-│   ├── Week1_Target_Trend.png                 # Mining target variable
-│   ├── Week4_Feature_Importance.png           # Feature importance
-│   └── Week4_Actual_vs_Predicted.png          # Model performance
+│   ├── Average_Vehicles_by_Hour.png     # Traffic patterns
+│   ├── Traffic_by_Junction.png          # Junction analysis
+│   ├── Target_Trend.png                 # Mining target variable
+│   ├── Feature_Importance.png           # Feature importance
+│   └── Actual_vs_Predicted.png          # Model performance
 │
 ├── Documentation/
 │   ├── Project1_Quality Prediction in a Mining Process.docx
-│   └── Sample_InternshipReport_USC_UCT.docx
+│   └── InternshipReport_USC_UCT.docx
 │
 └── README.md                                   # This file
 ```
